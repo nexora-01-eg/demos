@@ -192,6 +192,62 @@
   "thumb": "thumbs/mr99-tawazun-nutrition-app.webp"
  },
  {
+  "code": "MR80",
+  "name": "Product Expansion Engine",
+  "desc": "Expansion Engine بيقولك المنتج ده ينجح في أي سوق جديد",
+  "cat": "medical",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR80%20-%20Product%20Expansion%20Engine/",
+  "thumb": "thumbs/mr80-product-expansion-engine.webp"
+ },
+ {
+  "code": "MR84",
+  "name": "Rafiq App",
+  "desc": "رفيق: تطبيق واحد بيجمع مهامك وفواتيرك ومواعيدك",
+  "cat": "medical",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR84%20-%20Rafiq%20App/",
+  "thumb": "thumbs/mr84-rafiq-app.webp"
+ },
+ {
+  "code": "MR91",
+  "name": "Selim",
+  "desc": "سليم: باقات فحص دوري وتحاليل منزلية",
+  "cat": "medical",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR91%20-%20Selim/",
+  "thumb": "thumbs/mr91-selim.webp"
+ },
+ {
+  "code": "MR22",
+  "name": "Daqeeqa Quickcommerce App",
+  "desc": "دقيقة: توصيل سريع للبقالة والصيدلية والطلبات اليومية في ٣٠ دقيقة",
+  "cat": "medical",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR22%20-%20Daqeeqa%20Quickcommerce%20App/",
+  "thumb": "thumbs/mr22-daqeeqa-quickcommerce-app.webp"
+ },
+ {
+  "code": "MR33",
+  "name": "Falcon Ems Dispatch",
+  "desc": "فالكون: إسعاف خاص ونقل مرضى بين المستشفيات وتغطية طبية للفعاليات",
+  "cat": "medical",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR33%20-%20Falcon%20Ems%20Dispatch/",
+  "thumb": "thumbs/mr33-falcon-ems-dispatch.webp"
+ },
+ {
+  "code": "MR65",
+  "name": "Mu3eenak Equipment Rental",
+  "desc": "معينك: استشارة طبية بالفيديو مع أطباء في التخصصات المختلفة",
+  "cat": "medical",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR65%20-%20Mu3eenak%20Equipment%20Rental/",
+  "thumb": "thumbs/mr65-mu3eenak-equipment-rental.webp"
+ },
+ {
+  "code": "MR76",
+  "name": "Nuboogh Tutor App",
+  "desc": "نبوغ: تطبيق دروس خصوصية بيدور على مدرّس حسب المادة والمستوى",
+  "cat": "medical",
+  "url": "https://nexora-01-eg.github.io/mr-demos-education-fitness/MR76%20-%20Nuboogh%20Tutor%20App/",
+  "thumb": "thumbs/mr76-nuboogh-tutor-app.webp"
+ },
+ {
   "code": "MR1",
   "name": "Adl Law Firm",
   "desc": "موقع مكتب محاماة: شركات وعقود ومنازعات وتحكيم تجاري.",
@@ -248,6 +304,22 @@
   "thumb": "thumbs/mr89-saloni-salon-manager.webp"
  },
  {
+  "code": "MR63",
+  "name": "Monasabatna Events",
+  "desc": "مناسباتنا: تنظيم أفراح وخطوبة ومؤتمرات",
+  "cat": "beauty",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR63%20-%20Monasabatna%20Events/",
+  "thumb": "thumbs/mr63-monasabatna-events.webp"
+ },
+ {
+  "code": "MR90",
+  "name": "Sanay3i Home Services App",
+  "desc": "صنايعي: سباكة وكهرباء وتكييف ونجارة",
+  "cat": "beauty",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR90%20-%20Sanay3i%20Home%20Services%20App/",
+  "thumb": "thumbs/mr90-sanay3i-home-services-app.webp"
+ },
+ {
   "code": "MR27",
   "name": "Dorosi Tutor Manager",
   "desc": "إدارة مجموعات الدروس والحضور والأقساط للمدرّس الخاص.",
@@ -280,12 +352,36 @@
   "thumb": "thumbs/mr52-manhaj-elearning-platform.webp"
  },
  {
+  "code": "MR70",
+  "name": "Nagham Academy",
+  "desc": "أكاديمية نغم: دروس بيانو وجيتار وعود وإيقاع وغناء في القاهرة",
+  "cat": "education",
+  "url": "https://nexora-01-eg.github.io/mr-demos-education-fitness/MR70%20-%20Nagham%20Academy/",
+  "thumb": "thumbs/mr70-nagham-academy.webp"
+ },
+ {
   "code": "MR43",
   "name": "Iron Coach Gym Manager",
   "desc": "إدارة اشتراكات الجيم والتجديدات والحضور بالباركود.",
   "cat": "fitness",
   "url": "https://nexora-01-eg.github.io/mr-demos-education-fitness/MR43%20-%20Iron%20Coach%20Gym%20Manager/",
   "thumb": "thumbs/mr43-iron-coach-gym-manager.webp"
+ },
+ {
+  "code": "MR67",
+  "name": "Nabd Fitness",
+  "desc": "نبض: جيم وحصص جماعية في مصر الجديدة",
+  "cat": "fitness",
+  "url": "https://nexora-01-eg.github.io/mr-demos-education-fitness/MR67%20-%20Nabd%20Fitness/",
+  "thumb": "thumbs/mr67-nabd-fitness.webp"
+ },
+ {
+  "code": "MR68",
+  "name": "Nabd Gym Dashboard",
+  "desc": "لوحة إدارة جيم: أعضاء نشطين",
+  "cat": "fitness",
+  "url": "https://nexora-01-eg.github.io/mr-demos-education-fitness/MR68%20-%20Nabd%20Gym%20Dashboard/",
+  "thumb": "thumbs/mr68-nabd-gym-dashboard.webp"
  },
  {
   "code": "MR30",
@@ -336,6 +432,22 @@
   "thumb": "thumbs/mr106-warsha.webp"
  },
  {
+  "code": "MR39",
+  "name": "Grocery Pos",
+  "desc": "جروسي بوز: نقطة بيع سريعة للسوبرماركت — باركود",
+  "cat": "retail",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR39%20-%20Grocery%20Pos/",
+  "thumb": "thumbs/mr39-grocery-pos.webp"
+ },
+ {
+  "code": "MR79",
+  "name": "Print Shop Os",
+  "desc": "برنت شوب: نظام إدارة طلبات مطبعة — استلام الطلب",
+  "cat": "retail",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR79%20-%20Print%20Shop%20Os/",
+  "thumb": "thumbs/mr79-print-shop-os.webp"
+ },
+ {
   "code": "MR77",
   "name": "Nuzul Hotel",
   "desc": "بيت ضيافة بوتيك في أسوان على كورنيش النيل.",
@@ -360,12 +472,68 @@
   "thumb": "thumbs/mr102-travel-agency-os.webp"
  },
  {
+  "code": "MR53",
+  "name": "Mashwar Travel",
+  "desc": "وكالة مشوار: برامج سياحية جاهزة بأسعار معلنة",
+  "cat": "travel",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR53%20-%20Mashwar%20Travel/",
+  "thumb": "thumbs/mr53-mashwar-travel.webp"
+ },
+ {
   "code": "MR46",
   "name": "Lamsa Interior Design",
   "desc": "موقع تصميم داخلي وتنفيذ بأسعار بالمتر ومخططات 3D.",
   "cat": "realestate",
   "url": "https://nexora-01-eg.github.io/mr-demos-beauty/MR46%20-%20Lamsa%20Interior%20Design/",
   "thumb": "thumbs/mr46-lamsa-interior-design.webp"
+ },
+ {
+  "code": "MR66",
+  "name": "Muzad",
+  "desc": "مزاد: منصة مزادات إلكترونية بضمان مبلغ",
+  "cat": "realestate",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR66%20-%20Muzad/",
+  "thumb": "thumbs/mr66-muzad.webp"
+ },
+ {
+  "code": "MR7",
+  "name": "Aqari",
+  "desc": "عقاري: منصة عقارات في مصر",
+  "cat": "realestate",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR7%20-%20Aqari/",
+  "thumb": "thumbs/mr7-aqari.webp"
+ },
+ {
+  "code": "MR8",
+  "name": "Aqari Real Estate",
+  "desc": "Aqari Estates: قائمة مختارة من الفيلات والشقق في القاهرة الجديدة",
+  "cat": "realestate",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR8%20-%20Aqari%20Real%20Estate/",
+  "thumb": "thumbs/mr8-aqari-real-estate.webp"
+ },
+ {
+  "code": "MR88",
+  "name": "Sakan Real Estate",
+  "desc": "سكن: إيجار شقق ومكاتب في القاهرة والجيزة",
+  "cat": "realestate",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR88%20-%20Sakan%20Real%20Estate/",
+  "thumb": "thumbs/mr88-sakan-real-estate.webp"
+ },
+ {
+  "code": "MR17",
+  "name": "Car Rental Os",
+  "desc": "كار رنتال: تأجير سيارات يومي وشهري في القاهرة والإسكندرية",
+  "cat": "realestate",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR17%20-%20Car%20Rental%20Os/",
+  "thumb": "thumbs/mr17-car-rental-os.webp"
+ },
+ {
+  "code": "MR98",
+  "name": "Tashteeb Contractor App",
+  "desc": "تشطيب: مقاولات وتشطيبات شقق ومحلات",
+  "cat": "realestate",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR98%20-%20Tashteeb%20Contractor%20App/",
+  "thumb": "thumbs/mr98-tashteeb-contractor-app.webp"
  },
  {
   "code": "MR101",
@@ -432,6 +600,30 @@
   "thumb": "thumbs/mr35-fatoorati-invoice-tool.webp"
  },
  {
+  "code": "MR87",
+  "name": "Saas Master Pro — Mohamed Sadek",
+  "desc": "SaaS Master Pro: منصة عربية لإدارة العملاء والفواتير والمشاريع في مكان واحد",
+  "cat": "saas",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR87%20-%20Saas%20Master%20Pro%20%E2%80%94%20Mohamed%20Sadek/",
+  "thumb": "thumbs/mr87-saas-master-pro-mohamed-sadek.webp"
+ },
+ {
+  "code": "MR92",
+  "name": "ShadowX",
+  "desc": "ShadowX: كشف تسريب بيانات الموظفين",
+  "cat": "saas",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR92%20-%20ShadowX/",
+  "thumb": "thumbs/mr92-shadowx.webp"
+ },
+ {
+  "code": "MR54",
+  "name": "Matbaa Pro",
+  "desc": "مطبعة برو: طباعة أوفست ورقمية",
+  "cat": "saas",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR54%20-%20Matbaa%20Pro/",
+  "thumb": "thumbs/mr54-matbaa-pro.webp"
+ },
+ {
   "code": "MR107",
   "name": "Warsha App",
   "desc": "تطبيق حجز صيانة السيارة واستلامها من باب البيت.",
@@ -462,6 +654,46 @@
   "cat": "services",
   "url": "https://nexora-01-eg.github.io/mr-demos-beauty/MR37%20-%20Freim%20Photography%20Studio/",
   "thumb": "thumbs/mr37-freim-photography-studio.webp"
+ },
+ {
+  "code": "MR94",
+  "name": "Showroom Elite",
+  "desc": "Showroom Elite: معرض سيارات فاخرة مستعملة ومرسيدس وBMW وأودي",
+  "cat": "services",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR94%20-%20Showroom%20Elite/",
+  "thumb": "thumbs/mr94-showroom-elite.webp"
+ },
+ {
+  "code": "MR62",
+  "name": "Mobile Repair Os",
+  "desc": "موبايل ريبر: نظام ورشة صيانة — استلام جهاز",
+  "cat": "services",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR62%20-%20Mobile%20Repair%20Os/",
+  "thumb": "thumbs/mr62-mobile-repair-os.webp"
+ },
+ {
+  "code": "MR64",
+  "name": "Motor Garage App",
+  "desc": "موتور جاراج: ميكانيكا وكهرباء وتكييف وسمكرة",
+  "cat": "services",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR64%20-%20Motor%20Garage%20App/",
+  "thumb": "thumbs/mr64-motor-garage-app.webp"
+ },
+ {
+  "code": "MR9",
+  "name": "Arabeytak Car Marketplace",
+  "desc": "عربيتك: سوق سيارات مستعملة بفحص ١٢٠ نقطة",
+  "cat": "services",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR9%20-%20Arabeytak%20Car%20Marketplace/",
+  "thumb": "thumbs/mr9-arabeytak-car-marketplace.webp"
+ },
+ {
+  "code": "MR69",
+  "name": "Nadi Fit",
+  "desc": "نادي فِت: استوديو حصص جماعية في المعادي",
+  "cat": "services",
+  "url": "https://nexora-01-eg.github.io/mr-demos-education-fitness/MR69%20-%20Nadi%20Fit/",
+  "thumb": "thumbs/mr69-nadi-fit.webp"
  },
  {
   "code": "MR51",
@@ -502,5 +734,109 @@
   "cat": "apps",
   "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR23%20-%20Dawa%20Wedding%20Invitation/",
   "thumb": "thumbs/mr23-dawa-wedding-invitation.webp"
+ },
+ {
+  "code": "MR95",
+  "name": "Social Media Covers",
+  "desc": "Covers: تصاميم أغلفة وبوستات سوشيال ميديا عربية",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR95%20-%20Social%20Media%20Covers/",
+  "thumb": "thumbs/mr95-social-media-covers.webp"
+ },
+ {
+  "code": "MR109",
+  "name": "Wasalha Logistics Dashboard",
+  "desc": "وصلها: نظام واحد لإدارة الشحنات",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR109%20-%20Wasalha%20Logistics%20Dashboard/",
+  "thumb": "thumbs/mr109-wasalha-logistics-dashboard.webp"
+ },
+ {
+  "code": "MR11",
+  "name": "Athasy Furniture Store",
+  "desc": "أثاثي: كنبات وطاولات وغرف نوم من ورش مصرية",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR11%20-%20Athasy%20Furniture%20Store/",
+  "thumb": "thumbs/mr11-athasy-furniture-store.webp"
+ },
+ {
+  "code": "MR24",
+  "name": "Delivery Os Presentation",
+  "desc": "دليفري أو إس: عرض تقديمي لنظام تشغيل شركات التوصيل — استلام",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR24%20-%20Delivery%20Os%20Presentation/",
+  "thumb": "thumbs/mr24-delivery-os-presentation.webp"
+ },
+ {
+  "code": "MR25",
+  "name": "Delivery System",
+  "desc": "دليفري سيستم: لوحة إدارة لعمليات التوصيل — توزيع الطلبات",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR25%20-%20Delivery%20System/",
+  "thumb": "thumbs/mr25-delivery-system.webp"
+ },
+ {
+  "code": "MR71",
+  "name": "Naklety Moving Logistics",
+  "desc": "نقلتي: نقل أثاث وتغليف احترافي داخل القاهرة وبين المحافظات",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR71%20-%20Naklety%20Moving%20Logistics/",
+  "thumb": "thumbs/mr71-naklety-moving-logistics.webp"
+ },
+ {
+  "code": "MR72",
+  "name": "Naqel Logistics",
+  "desc": "ناقل: شحن بري وتوزيع ومخازن",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR72%20-%20Naqel%20Logistics/",
+  "thumb": "thumbs/mr72-naqel-logistics.webp"
+ },
+ {
+  "code": "MR73",
+  "name": "Naql Express",
+  "desc": "نقل إكسبرس: شحن سريع للطرود والمستندات داخل القاهرة",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR73%20-%20Naql%20Express/",
+  "thumb": "thumbs/mr73-naql-express.webp"
+ },
+ {
+  "code": "MR96",
+  "name": "Supermart",
+  "desc": "سوبرمارت: بقالة وألبان وخضار ومنظفات بأسعار السوق",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR96%20-%20Supermart/",
+  "thumb": "thumbs/mr96-supermart.webp"
+ },
+ {
+  "code": "MR44",
+  "name": "Kitchen Board",
+  "desc": "كيتشن بورد: شاشة مطبخ (KDS) بتعرض الطلبات على الشيف",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR44%20-%20Kitchen%20Board/",
+  "thumb": "thumbs/mr44-kitchen-board.webp"
+ },
+ {
+  "code": "MR59",
+  "name": "Menu Pizza Slice",
+  "desc": "بيتزا سلايس: بيتزا إيطالية عجينة مخمرة ٤٨ ساعة",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR59%20-%20Menu%20Pizza%20Slice/",
+  "thumb": "thumbs/mr59-menu-pizza-slice.webp"
+ },
+ {
+  "code": "MR82",
+  "name": "Qors Bakery App",
+  "desc": "قرص: مخبوزات وخبز بلدي وكيك بيتعمل كل يوم",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR82%20-%20Qors%20Bakery%20App/",
+  "thumb": "thumbs/mr82-qors-bakery-app.webp"
+ },
+ {
+  "code": "MR97",
+  "name": "Tabaq Restaurant App",
+  "desc": "طبق: أكل بيتي مصري — مشويات وطواجن وكشري",
+  "cat": "apps",
+  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR97%20-%20Tabaq%20Restaurant%20App/",
+  "thumb": "thumbs/mr97-tabaq-restaurant-app.webp"
  }
 ]
