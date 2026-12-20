@@ -272,6 +272,38 @@
   "thumb": "thumbs/mr89-saloni-salon-manager.webp"
  },
  {
+  "code": "MR44",
+  "name": "Kitchen Board",
+  "desc": "كيتشن بورد: شاشة مطبخ (KDS) بتعرض الطلبات على الشيف.",
+  "cat": "food",
+  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR44%20-%20Kitchen%20Board/",
+  "thumb": "thumbs/mr44-kitchen-board.webp"
+ },
+ {
+  "code": "MR59",
+  "name": "Menu Pizza Slice",
+  "desc": "بيتزا سلايس: بيتزا إيطالية بعجينة مخمرة ٤٨ ساعة.",
+  "cat": "food",
+  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR59%20-%20Menu%20Pizza%20Slice/",
+  "thumb": "thumbs/mr59-menu-pizza-slice.webp"
+ },
+ {
+  "code": "MR82",
+  "name": "Qors Bakery App",
+  "desc": "قرص: مخبوزات وخبز بلدي وكيك يومي.",
+  "cat": "food",
+  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR82%20-%20Qors%20Bakery%20App/",
+  "thumb": "thumbs/mr82-qors-bakery-app.webp"
+ },
+ {
+  "code": "MR97",
+  "name": "Tabaq Restaurant App",
+  "desc": "طبق: أكل بيتي مصري — مشويات وطواجن وكشري.",
+  "cat": "food",
+  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR97%20-%20Tabaq%20Restaurant%20App/",
+  "thumb": "thumbs/mr97-tabaq-restaurant-app.webp"
+ },
+ {
   "code": "MR27",
   "name": "Dorosi Tutor Manager",
   "desc": "إدارة مجموعات الدروس والحضور والأقساط للمدرّس الخاص.",
@@ -438,6 +470,62 @@
   "cat": "retail",
   "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR96%20-%20Supermart/",
   "thumb": "thumbs/mr96-supermart.webp"
+ },
+ {
+  "code": "MR109",
+  "name": "Wasalha Logistics Dashboard",
+  "desc": "وصلها: نظام واحد لإدارة الشحنات.",
+  "cat": "logistics",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR109%20-%20Wasalha%20Logistics%20Dashboard/",
+  "thumb": "thumbs/mr109-wasalha-logistics-dashboard.webp"
+ },
+ {
+  "code": "MR22",
+  "name": "Daqeeqa Quickcommerce App",
+  "desc": "دقيقة: توصيل بقالة وصيدلية وطلباتك اليومية في ٣٠ دقيقة.",
+  "cat": "logistics",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR22%20-%20Daqeeqa%20Quickcommerce%20App/",
+  "thumb": "thumbs/mr22-daqeeqa-quickcommerce-app.webp"
+ },
+ {
+  "code": "MR24",
+  "name": "Delivery Os Presentation",
+  "desc": "عرض تقديمي لنظام تشغيل شركات التوصيل.",
+  "cat": "logistics",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR24%20-%20Delivery%20Os%20Presentation/",
+  "thumb": "thumbs/mr24-delivery-os-presentation.webp"
+ },
+ {
+  "code": "MR25",
+  "name": "Delivery System",
+  "desc": "لوحة إدارة لعمليات التوصيل وتوزيع الطلبات.",
+  "cat": "logistics",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR25%20-%20Delivery%20System/",
+  "thumb": "thumbs/mr25-delivery-system.webp"
+ },
+ {
+  "code": "MR71",
+  "name": "Naklety Moving Logistics",
+  "desc": "نقلتي: نقل أثاث وتغليف داخل القاهرة وبين المحافظات.",
+  "cat": "logistics",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR71%20-%20Naklety%20Moving%20Logistics/",
+  "thumb": "thumbs/mr71-naklety-moving-logistics.webp"
+ },
+ {
+  "code": "MR72",
+  "name": "Naqel Logistics",
+  "desc": "ناقل: شحن بري وتوزيع ومخازن.",
+  "cat": "logistics",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR72%20-%20Naqel%20Logistics/",
+  "thumb": "thumbs/mr72-naqel-logistics.webp"
+ },
+ {
+  "code": "MR73",
+  "name": "Naql Express",
+  "desc": "نقل إكسبرس: شحن سريع للطرود والمستندات.",
+  "cat": "logistics",
+  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR73%20-%20Naql%20Express/",
+  "thumb": "thumbs/mr73-naql-express.webp"
  },
  {
   "code": "MR77",
@@ -750,93 +838,5 @@
   "cat": "apps",
   "url": "https://nexora-01-eg.github.io/mr-demos-misc/MR95%20-%20Social%20Media%20Covers/",
   "thumb": "thumbs/mr95-social-media-covers.webp"
- },
- {
-  "code": "MR109",
-  "name": "Wasalha Logistics Dashboard",
-  "desc": "وصلها: نظام واحد لإدارة الشحنات.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR109%20-%20Wasalha%20Logistics%20Dashboard/",
-  "thumb": "thumbs/mr109-wasalha-logistics-dashboard.webp"
- },
- {
-  "code": "MR22",
-  "name": "Daqeeqa Quickcommerce App",
-  "desc": "دقيقة: توصيل بقالة وصيدلية وطلباتك اليومية في ٣٠ دقيقة.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR22%20-%20Daqeeqa%20Quickcommerce%20App/",
-  "thumb": "thumbs/mr22-daqeeqa-quickcommerce-app.webp"
- },
- {
-  "code": "MR24",
-  "name": "Delivery Os Presentation",
-  "desc": "عرض تقديمي لنظام تشغيل شركات التوصيل.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR24%20-%20Delivery%20Os%20Presentation/",
-  "thumb": "thumbs/mr24-delivery-os-presentation.webp"
- },
- {
-  "code": "MR25",
-  "name": "Delivery System",
-  "desc": "لوحة إدارة لعمليات التوصيل وتوزيع الطلبات.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR25%20-%20Delivery%20System/",
-  "thumb": "thumbs/mr25-delivery-system.webp"
- },
- {
-  "code": "MR71",
-  "name": "Naklety Moving Logistics",
-  "desc": "نقلتي: نقل أثاث وتغليف داخل القاهرة وبين المحافظات.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR71%20-%20Naklety%20Moving%20Logistics/",
-  "thumb": "thumbs/mr71-naklety-moving-logistics.webp"
- },
- {
-  "code": "MR72",
-  "name": "Naqel Logistics",
-  "desc": "ناقل: شحن بري وتوزيع ومخازن.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR72%20-%20Naqel%20Logistics/",
-  "thumb": "thumbs/mr72-naqel-logistics.webp"
- },
- {
-  "code": "MR73",
-  "name": "Naql Express",
-  "desc": "نقل إكسبرس: شحن سريع للطرود والمستندات.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR73%20-%20Naql%20Express/",
-  "thumb": "thumbs/mr73-naql-express.webp"
- },
- {
-  "code": "MR44",
-  "name": "Kitchen Board",
-  "desc": "كيتشن بورد: شاشة مطبخ (KDS) بتعرض الطلبات على الشيف.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR44%20-%20Kitchen%20Board/",
-  "thumb": "thumbs/mr44-kitchen-board.webp"
- },
- {
-  "code": "MR59",
-  "name": "Menu Pizza Slice",
-  "desc": "بيتزا سلايس: بيتزا إيطالية بعجينة مخمرة ٤٨ ساعة.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR59%20-%20Menu%20Pizza%20Slice/",
-  "thumb": "thumbs/mr59-menu-pizza-slice.webp"
- },
- {
-  "code": "MR82",
-  "name": "Qors Bakery App",
-  "desc": "قرص: مخبوزات وخبز بلدي وكيك يومي.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR82%20-%20Qors%20Bakery%20App/",
-  "thumb": "thumbs/mr82-qors-bakery-app.webp"
- },
- {
-  "code": "MR97",
-  "name": "Tabaq Restaurant App",
-  "desc": "طبق: أكل بيتي مصري — مشويات وطواجن وكشري.",
-  "cat": "apps",
-  "url": "https://nexora-01-eg.github.io/mr-demos-food/MR97%20-%20Tabaq%20Restaurant%20App/",
-  "thumb": "thumbs/mr97-tabaq-restaurant-app.webp"
  }
 ]
