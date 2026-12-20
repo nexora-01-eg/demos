@@ -1,0 +1,1048 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ديموهات محمد صادق — ٦٣ ديمو في مكان واحد</title>
+<meta name="description" content="معرض كل الديموهات اللي بنيتها: ٦٣ موقع وتطبيق ونظام، مقسّمين بالمجال مع صورة من أول شاشة ولينك مباشر لكل واحد.">
+<meta name="theme-color" content="#08080a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ديموهات محمد صادق — ٦٣ ديمو">
+<meta property="og:description" content="كل الديموهات في مكان واحد، مقسّمة بالمجال.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#08080a; --cream:#F3EAD8; --dim:#A79E8E; --dim2:#7C7466;
+  --gold:#D8B46B; --gold2:#F2DCA9; --line2:rgba(255,255,255,.06);
+  --glass:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--ink); color:var(--cream);
+  font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-weight:400; line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background:
+    radial-gradient(900px 520px at 85% -8%, rgba(216,180,107,.13), transparent 65%),
+    radial-gradient(700px 480px at 8% 4%, rgba(216,180,107,.06), transparent 70%),
+    radial-gradient(1000px 700px at 50% 108%, rgba(216,180,107,.05), transparent 70%);
+}
+body::after{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+}
+a{color:inherit;text-decoration:none}
+.wrap{position:relative; z-index:2; max-width:1320px; margin:0 auto; padding:0 clamp(16px,4vw,44px)}
+[hidden]{display:none!important}
+
+/* header */
+.top{
+  position:sticky; top:0; z-index:30;
+  backdrop-filter:blur(20px) saturate(140%); -webkit-backdrop-filter:blur(20px) saturate(140%);
+  background:linear-gradient(180deg,rgba(8,8,10,.93),rgba(8,8,10,.66));
+  border-bottom:1px solid var(--line2);
+}
+.top .wrap{display:flex; align-items:center; justify-content:space-between; height:66px; gap:16px}
+.brand{display:flex; align-items:center; gap:11px; font-weight:600; letter-spacing:.2px}
+.brand-mark{
+  width:38px; height:38px; border-radius:12px; display:grid; place-items:center;
+  background:linear-gradient(145deg,#2a2318,#14110c); border:1px solid rgba(216,180,107,.45);
+  color:var(--gold2); font-size:13px; font-weight:700;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09), 0 6px 18px rgba(0,0,0,.45);
+}
+.brand small{display:block; font-size:10.5px; color:var(--dim2); font-weight:400; letter-spacing:.3px; margin-top:-3px}
+.top-link{
+  font-size:13.5px; color:var(--cream); border:1px solid var(--line2); border-radius:999px;
+  padding:8px 16px; background:rgba(255,255,255,.03); transition:.25s; white-space:nowrap;
+}
+.top-link:hover{border-color:rgba(216,180,107,.5); background:rgba(216,180,107,.09); color:var(--gold2)}
+
+/* hero */
+.hero{padding:clamp(44px,7vw,84px) 0 26px}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:9px; font-size:12.5px; color:var(--gold);
+  border:1px solid rgba(216,180,107,.28); border-radius:999px; padding:7px 15px;
+  background:rgba(216,180,107,.06); letter-spacing:.4px;
+}
+.eyebrow i{width:6px; height:6px; border-radius:50%; background:var(--gold); box-shadow:0 0 10px var(--gold); display:block}
+h1{font-size:clamp(33px,5.6vw,66px); line-height:1.16; font-weight:700; margin:20px 0 0; letter-spacing:-.5px}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,var(--gold2),var(--gold) 45%,#A8843C 95%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.hero p{max-width:600px; color:var(--dim); font-size:clamp(13.5px,1.7vw,16.5px); margin:15px 0 0; font-weight:300}
+
+/* controls */
+.controls{position:sticky; top:66px; z-index:20; padding:14px 0 12px; background:linear-gradient(180deg,rgba(8,8,10,.97),rgba(8,8,10,.88) 72%,rgba(8,8,10,0))}
+.search{position:relative; max-width:520px}
+.search svg{position:absolute; inset-inline-start:16px; top:50%; transform:translateY(-50%); width:17px; height:17px; fill:none; stroke:var(--dim2); stroke-width:1.8}
+.search input{
+  width:100%; height:48px; border-radius:14px; border:1px solid var(--line2);
+  background:rgba(255,255,255,.04); color:var(--cream); font-family:inherit; font-size:14.5px;
+  padding:0 46px 0 16px; outline:none; transition:.25s;
+}
+.search input::placeholder{color:var(--dim2)}
+.search input:focus{border-color:rgba(216,180,107,.5); background:rgba(216,180,107,.05); box-shadow:0 0 0 4px rgba(216,180,107,.07)}
+.chips{display:flex; gap:9px; overflow-x:auto; margin-top:13px; padding-bottom:4px; scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto; font-family:inherit; font-size:13.5px; color:var(--dim); cursor:pointer;
+  border:1px solid var(--line2); background:rgba(255,255,255,.03); border-radius:999px;
+  padding:8px 15px; transition:.22s; display:inline-flex; align-items:center; gap:8px; white-space:nowrap;
+}
+.chip span{font-size:11.5px; color:var(--dim2); background:rgba(255,255,255,.05); border-radius:999px; padding:1px 7px}
+.chip:hover{color:var(--cream); border-color:rgba(216,180,107,.34)}
+.chip.is-active{
+  color:#14100a; background:linear-gradient(140deg,var(--gold2),var(--gold)); border-color:transparent; font-weight:600;
+  box-shadow:0 6px 20px rgba(216,180,107,.22);
+}
+.chip.is-active span{color:#3a2e18; background:rgba(0,0,0,.13)}
+
+/* groups */
+main{padding-bottom:30px}
+.group{padding-top:clamp(24px,3.6vw,40px); scroll-margin-top:150px}
+.group-head{display:flex; align-items:baseline; gap:14px; margin-bottom:18px; padding-bottom:12px; border-bottom:1px solid var(--line2); position:relative}
+.group-head::after{content:""; position:absolute; inset-inline-start:0; bottom:-1px; width:64px; height:1px; background:linear-gradient(90deg,var(--gold),transparent)}
+.group-head h2{font-size:clamp(19px,2.4vw,24px); font-weight:600; margin:0; letter-spacing:-.2px}
+.badge{font-size:12.5px; color:var(--dim); border:1px solid var(--line2); border-radius:999px; padding:3px 11px; background:rgba(255,255,255,.03)}
+.badge b{color:var(--gold); font-weight:600}
+
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(268px,1fr)); gap:clamp(14px,1.8vw,22px)}
+.card{
+  position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--line2);
+  background:var(--glass); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  transition:transform .35s cubic-bezier(.2,.7,.3,1), border-color .35s, box-shadow .35s;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05), 0 10px 30px rgba(0,0,0,.28);
+}
+.card:hover{transform:translateY(-5px); border-color:rgba(216,180,107,.42); box-shadow:inset 0 1px 0 rgba(255,255,255,.07), 0 22px 50px rgba(0,0,0,.55), 0 0 0 1px rgba(216,180,107,.1)}
+.shot{display:block; position:relative; aspect-ratio:16/10; overflow:hidden; background:#101014}
+.shot img{width:100%; height:100%; object-fit:cover; object-position:top center; display:block; transition:transform .6s cubic-bezier(.2,.7,.3,1); filter:saturate(.96)}
+.card:hover .shot img{transform:scale(1.045)}
+.shot::after{content:""; position:absolute; inset:0; background:linear-gradient(to top,rgba(8,8,10,.78),rgba(8,8,10,.05) 46%,transparent); opacity:.92; transition:.35s}
+.card:hover .shot::after{opacity:1}
+.go{
+  position:absolute; inset-inline-start:12px; bottom:12px; z-index:2;
+  display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:600;
+  color:#14100a; background:linear-gradient(140deg,var(--gold2),var(--gold)); border-radius:999px; padding:6px 12px;
+  opacity:0; transform:translateY(6px); transition:.3s;
+}
+.go svg{width:13px; height:13px; fill:none; stroke:currentColor; stroke-width:2.2}
+.card:hover .go{opacity:1; transform:none}
+.body{padding:14px 15px 17px}
+.code{font-size:10.5px; letter-spacing:.9px; color:var(--gold); opacity:.85; font-weight:600}
+.body h3{font-size:15.5px; font-weight:600; margin:5px 0 6px; letter-spacing:-.1px; line-height:1.35}
+.body p{font-size:13px; color:var(--dim); margin:0; font-weight:300; line-height:1.65}
+
+.totop{
+  position:fixed; inset-inline-start:18px; bottom:18px; z-index:25; width:44px; height:44px; border-radius:50%;
+  border:1px solid rgba(216,180,107,.35); background:rgba(20,17,12,.8); color:var(--gold2); font-size:17px;
+  backdrop-filter:blur(12px); cursor:pointer; opacity:0; pointer-events:none; transition:.3s;
+  box-shadow:0 10px 30px rgba(0,0,0,.45);
+}
+.totop.is-on{opacity:1; pointer-events:auto}
+.totop:hover{border-color:rgba(216,180,107,.7); background:rgba(216,180,107,.14)}
+.empty{text-align:center; color:var(--dim); padding:64px 0; font-size:15px}
+.empty b{color:var(--cream)}
+
+footer{border-top:1px solid var(--line2); margin-top:30px; padding:24px 0 40px; color:var(--dim2); font-size:12.5px}
+footer .wrap{display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:space-between}
+footer b{color:var(--gold); font-weight:600}
+footer a{color:var(--gold); opacity:.9}
+footer a:hover{opacity:1; text-decoration:underline}
+
+@media (min-width:901px){.chips{flex-wrap:wrap; overflow:visible}}
+@media (max-width:700px){
+  .top .wrap{height:60px}
+  .controls{top:60px}
+  .hero{padding-top:32px}
+  h1{letter-spacing:-.2px}
+  .grid{grid-template-columns:1fr; gap:14px}
+  .go{opacity:1; transform:none}
+  .shot::after{opacity:.85}
+  .brand small{display:none}
+  .brand-mark{width:34px;height:34px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important; animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark">م.ص</span>
+      <span>معرض الديمو<small>Mohamed Sadek · Demo Gallery</small></span>
+    </a>
+    <a class="top-link" href="https://nexora-01-eg.github.io/work/" target="_blank" rel="noopener">البورتفوليو ↗</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="hero">
+      <span class="eyebrow"><i></i> ٦٣ ديمو حقيقي · ١١ مجال</span>
+      <h1>كل الديموهات <em>قدامك</em><br>في مكان واحد</h1>
+      <p>كل موقع وتطبيق ونظام بنيته، بصورة من أول شاشة ولينك يفتحه على طول. مقسّمين بالمجال، ولو عايز حاجة معيّنة اكتب اسمها في البحث.</p>
+    </section>
+
+    <section class="controls">
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="ابحث باسم الديمو أو نوعه… (مثال: صيدلية، عيادة، حلاق)" aria-label="بحث في الديموهات" autocomplete="off">
+      </div>
+      <nav class="chips" id="chips">
+        <button class="chip is-active" data-cat="all">كل المجالات <span>٦٣</span></button>
+        <button class="chip" data-cat="medical">طبي وصحة <span>٢٤</span></button>
+        <button class="chip" data-cat="law">محاماة وقانون <span>٢</span></button>
+        <button class="chip" data-cat="beauty">حلاقة وبيوتي <span>٥</span></button>
+        <button class="chip" data-cat="education">تعليم وتدريب <span>٤</span></button>
+        <button class="chip" data-cat="fitness">رياضة ولياقة <span>١</span></button>
+        <button class="chip" data-cat="retail">تجارة ومتاجر <span>٦</span></button>
+        <button class="chip" data-cat="travel">سفر وفنادق <span>٣</span></button>
+        <button class="chip" data-cat="realestate">عقارات وديكور <span>١</span></button>
+        <button class="chip" data-cat="saas">أنظمة ومنصات <span>٨</span></button>
+        <button class="chip" data-cat="services">خدمات وأعمال <span>٤</span></button>
+        <button class="chip" data-cat="apps">تطبيقات وأدوات <span>٥</span></button>
+      </nav>
+    </section>
+
+    <div id="groups">
+      <section class="group" id="g-medical" data-cat="medical">
+        <header class="group-head">
+          <h2>طبي وصحة</h2>
+          <span class="badge"><b data-count>٢٤</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="medical" data-code="MR111" data-name="Wren Clinic Landing" data-desc="لاندنج عيادة رعاية أولية بحجز واستشارة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR111%20-%20Wren%20Clinic%20Landing/" target="_blank" rel="noopener">
+            <img src="thumbs/mr111-wren-clinic-landing.webp" alt="Wren Clinic Landing" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR111</span>
+            <h3>Wren Clinic Landing</h3>
+            <p>لاندنج عيادة رعاية أولية بحجز واستشارة.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR14" data-name="Auravita Patient Portal" data-desc="بوابة مريض: ملفك الطبي كله في مكان واحد.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR14%20-%20Auravita%20Patient%20Portal/" target="_blank" rel="noopener">
+            <img src="thumbs/mr14-auravita-patient-portal.webp" alt="Auravita Patient Portal" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR14</span>
+            <h3>Auravita Patient Portal</h3>
+            <p>بوابة مريض: ملفك الطبي كله في مكان واحد.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR18" data-name="Clinic Os" data-desc="نظام إدارة عيادات: مواعيد وملفات مرضى وفواتير وتأمين.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR18%20-%20Clinic%20Os/" target="_blank" rel="noopener">
+            <img src="thumbs/mr18-clinic-os.webp" alt="Clinic Os" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR18</span>
+            <h3>Clinic Os</h3>
+            <p>نظام إدارة عيادات: مواعيد وملفات مرضى وفواتير وتأمين.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR26" data-name="Doctor Demos" data-desc="دليل أطباء بالبحث والحجز في دقيقتين.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR26%20-%20Doctor%20Demos/" target="_blank" rel="noopener">
+            <img src="thumbs/mr26-doctor-demos.webp" alt="Doctor Demos" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR26</span>
+            <h3>Doctor Demos</h3>
+            <p>دليل أطباء بالبحث والحجز في دقيقتين.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR31" data-name="Enamel Dental Dashboard" data-desc="لوحة إدارة عيادة أسنان على شاشة واحدة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR31%20-%20Enamel%20Dental%20Dashboard/" target="_blank" rel="noopener">
+            <img src="thumbs/mr31-enamel-dental-dashboard.webp" alt="Enamel Dental Dashboard" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR31</span>
+            <h3>Enamel Dental Dashboard</h3>
+            <p>لوحة إدارة عيادة أسنان على شاشة واحدة.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR32" data-name="Eyadaty Solo Practice" data-desc="موقع عيادة عيون لطبيب منفرد بملف مريض من سنين.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR32%20-%20Eyadaty%20Solo%20Practice/" target="_blank" rel="noopener">
+            <img src="thumbs/mr32-eyadaty-solo-practice.webp" alt="Eyadaty Solo Practice" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR32</span>
+            <h3>Eyadaty Solo Practice</h3>
+            <p>موقع عيادة عيون لطبيب منفرد بملف مريض من سنين.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR38" data-name="Froui Clinic Saas" data-desc="منصة SaaS لإدارة العيادات: مواعيد وفواتير وتقارير.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR38%20-%20Froui%20Clinic%20Saas/" target="_blank" rel="noopener">
+            <img src="thumbs/mr38-froui-clinic-saas.webp" alt="Froui Clinic Saas" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR38</span>
+            <h3>Froui Clinic Saas</h3>
+            <p>منصة SaaS لإدارة العيادات: مواعيد وفواتير وتقارير.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR4" data-name="Al Attar Pharmacy Dashboard" data-desc="لوحة مخزون الصيدلية وتنبيهات النواقص.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR4%20-%20Al%20Attar%20Pharmacy%20Dashboard/" target="_blank" rel="noopener">
+            <img src="thumbs/mr4-al-attar-pharmacy-dashboard.webp" alt="Al Attar Pharmacy Dashboard" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR4</span>
+            <h3>Al Attar Pharmacy Dashboard</h3>
+            <p>لوحة مخزون الصيدلية وتنبيهات النواقص.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR40" data-name="Haraka Physio App" data-desc="تطبيق علاج طبيعي بتمارين وتتبع تقدم بالأرقام.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR40%20-%20Haraka%20Physio%20App/" target="_blank" rel="noopener">
+            <img src="thumbs/mr40-haraka-physio-app.webp" alt="Haraka Physio App" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR40</span>
+            <h3>Haraka Physio App</h3>
+            <p>تطبيق علاج طبيعي بتمارين وتتبع تقدم بالأرقام.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR42" data-name="Ibtisama App" data-desc="عيادة أسنان بأسعار معلنة وحجز أونلاين في ٣٠ ثانية.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR42%20-%20Ibtisama%20App/" target="_blank" rel="noopener">
+            <img src="thumbs/mr42-ibtisama-app.webp" alt="Ibtisama App" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR42</span>
+            <h3>Ibtisama App</h3>
+            <p>عيادة أسنان بأسعار معلنة وحجز أونلاين في ٣٠ ثانية.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR45" data-name="Lamha Optician App" data-desc="تطبيق نظارات: اعرف مقاس نظارتك من الموبايل.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR45%20-%20Lamha%20Optician%20App/" target="_blank" rel="noopener">
+            <img src="thumbs/mr45-lamha-optician-app.webp" alt="Lamha Optician App" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR45</span>
+            <h3>Lamha Optician App</h3>
+            <p>تطبيق نظارات: اعرف مقاس نظارتك من الموبايل.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR5" data-name="Alief Vet Clinic" data-desc="موقع عيادة بيطرية بحجز وخدمات.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR5%20-%20Alief%20Vet%20Clinic/" target="_blank" rel="noopener">
+            <img src="thumbs/mr5-alief-vet-clinic.webp" alt="Alief Vet Clinic" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR5</span>
+            <h3>Alief Vet Clinic</h3>
+            <p>موقع عيادة بيطرية بحجز وخدمات.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR55" data-name="Medcore Hospital Dashboard" data-desc="لوحة مستشفى: أقسام وأسرّة ومؤشرات على شاشة واحدة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR55%20-%20Medcore%20Hospital%20Dashboard/" target="_blank" rel="noopener">
+            <img src="thumbs/mr55-medcore-hospital-dashboard.webp" alt="Medcore Hospital Dashboard" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR55</span>
+            <h3>Medcore Hospital Dashboard</h3>
+            <p>لوحة مستشفى: أقسام وأسرّة ومؤشرات على شاشة واحدة.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR56" data-name="Medflow Booking Platform" data-desc="منصة حجز عند الدكتور في ٣٠ ثانية.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR56%20-%20Medflow%20Booking%20Platform/" target="_blank" rel="noopener">
+            <img src="thumbs/mr56-medflow-booking-platform.webp" alt="Medflow Booking Platform" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR56</span>
+            <h3>Medflow Booking Platform</h3>
+            <p>منصة حجز عند الدكتور في ٣٠ ثانية.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR57" data-name="Medical Bi Platform" data-desc="تقارير BI طبية وأرقام المستشفى في لوحة واحدة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR57%20-%20Medical%20Bi%20Platform/" target="_blank" rel="noopener">
+            <img src="thumbs/mr57-medical-bi-platform.webp" alt="Medical Bi Platform" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR57</span>
+            <h3>Medical Bi Platform</h3>
+            <p>تقارير BI طبية وأرقام المستشفى في لوحة واحدة.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR58" data-name="Medical Crm Platform" data-desc="CRM طبي يتابع رحلة كل مريض.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR58%20-%20Medical%20Crm%20Platform/" target="_blank" rel="noopener">
+            <img src="thumbs/mr58-medical-crm-platform.webp" alt="Medical Crm Platform" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR58</span>
+            <h3>Medical Crm Platform</h3>
+            <p>CRM طبي يتابع رحلة كل مريض.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR6" data-name="Apotheca Pharmacy Pos" data-desc="كاشير صيدلية بواجهة تفهم الدوا.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR6%20-%20Apotheca%20Pharmacy%20Pos/" target="_blank" rel="noopener">
+            <img src="thumbs/mr6-apotheca-pharmacy-pos.webp" alt="Apotheca Pharmacy Pos" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR6</span>
+            <h3>Apotheca Pharmacy Pos</h3>
+            <p>كاشير صيدلية بواجهة تفهم الدوا.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR60" data-name="Meridian Diagnostics" data-desc="موقع معمل تحاليل بنتيجة في ٤ ساعات.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR60%20-%20Meridian%20Diagnostics/" target="_blank" rel="noopener">
+            <img src="thumbs/mr60-meridian-diagnostics.webp" alt="Meridian Diagnostics" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR60</span>
+            <h3>Meridian Diagnostics</h3>
+            <p>موقع معمل تحاليل بنتيجة في ٤ ساعات.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR61" data-name="Meridian Health" data-desc="مجموعة طبية بملف مريض واحد لكل الفروع.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR61%20-%20Meridian%20Health/" target="_blank" rel="noopener">
+            <img src="thumbs/mr61-meridian-health.webp" alt="Meridian Health" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR61</span>
+            <h3>Meridian Health</h3>
+            <p>مجموعة طبية بملف مريض واحد لكل الفروع.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR75" data-name="Nilecare Claims Portal" data-desc="بوابة مطالبات تأمين طبي من غير ورق.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR75%20-%20Nilecare%20Claims%20Portal/" target="_blank" rel="noopener">
+            <img src="thumbs/mr75-nilecare-claims-portal.webp" alt="Nilecare Claims Portal" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR75</span>
+            <h3>Nilecare Claims Portal</h3>
+            <p>بوابة مطالبات تأمين طبي من غير ورق.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR81" data-name="Pulse Icu Monitoring" data-desc="شاشة متابعة العناية المركزة لايف.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR81%20-%20Pulse%20Icu%20Monitoring/" target="_blank" rel="noopener">
+            <img src="thumbs/mr81-pulse-icu-monitoring.webp" alt="Pulse Icu Monitoring" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR81</span>
+            <h3>Pulse Icu Monitoring</h3>
+            <p>شاشة متابعة العناية المركزة لايف.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR85" data-name="Rafiq Veterinary Clinic" data-desc="عيادة بيطرية بملف لكل حيوان ومتابعة من أول كشف.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR85%20-%20Rafiq%20Veterinary%20Clinic/" target="_blank" rel="noopener">
+            <img src="thumbs/mr85-rafiq-veterinary-clinic.webp" alt="Rafiq Veterinary Clinic" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR85</span>
+            <h3>Rafiq Veterinary Clinic</h3>
+            <p>عيادة بيطرية بملف لكل حيوان ومتابعة من أول كشف.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR93" data-name="Shifaa Pharmacy" data-desc="صيدلية أونلاين بتوصيل الدوا للبيت في ساعة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR93%20-%20Shifaa%20Pharmacy/" target="_blank" rel="noopener">
+            <img src="thumbs/mr93-shifaa-pharmacy.webp" alt="Shifaa Pharmacy" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR93</span>
+            <h3>Shifaa Pharmacy</h3>
+            <p>صيدلية أونلاين بتوصيل الدوا للبيت في ساعة.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="medical" data-code="MR99" data-name="Tawazun Nutrition App" data-desc="تطبيق تغذية يبني أكل يناسب جسمك ووقتك.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-medical/MR99%20-%20Tawazun%20Nutrition%20App/" target="_blank" rel="noopener">
+            <img src="thumbs/mr99-tawazun-nutrition-app.webp" alt="Tawazun Nutrition App" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR99</span>
+            <h3>Tawazun Nutrition App</h3>
+            <p>تطبيق تغذية يبني أكل يناسب جسمك ووقتك.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-law" data-cat="law">
+        <header class="group-head">
+          <h2>محاماة وقانون</h2>
+          <span class="badge"><b data-count>٢</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="law" data-code="MR1" data-name="Adl Law Firm" data-desc="موقع مكتب محاماة: شركات وعقود ومنازعات وتحكيم تجاري.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR1%20-%20Adl%20Law%20Firm/" target="_blank" rel="noopener">
+            <img src="thumbs/mr1-adl-law-firm.webp" alt="Adl Law Firm" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR1</span>
+            <h3>Adl Law Firm</h3>
+            <p>موقع مكتب محاماة: شركات وعقود ومنازعات وتحكيم تجاري.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="law" data-code="MR49" data-name="Law Firm Os" data-desc="موقع مكتب محاماة كبير بخدماته وقضاياه منذ ١٩٩٨.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR49%20-%20Law%20Firm%20Os/" target="_blank" rel="noopener">
+            <img src="thumbs/mr49-law-firm-os.webp" alt="Law Firm Os" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR49</span>
+            <h3>Law Firm Os</h3>
+            <p>موقع مكتب محاماة كبير بخدماته وقضاياه منذ ١٩٩٨.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-beauty" data-cat="beauty">
+        <header class="group-head">
+          <h2>حلاقة وبيوتي</h2>
+          <span class="badge"><b data-count>٥</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="beauty" data-code="MR15" data-name="Barber Brand System" data-desc="دليل هوية كاملة لعلامة حلاقة: شعار وألوان وخطوط وتطبيقات.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR15%20-%20Barber%20Brand%20System/" target="_blank" rel="noopener">
+            <img src="thumbs/mr15-barber-brand-system.webp" alt="Barber Brand System" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR15</span>
+            <h3>Barber Brand System</h3>
+            <p>دليل هوية كاملة لعلامة حلاقة: شعار وألوان وخطوط وتطبيقات.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="beauty" data-code="MR16" data-name="Barber Empire" data-desc="موقع حلاقة رجالية بثلاث فروع، بأسعار واضحة وحجز أونلاين.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR16%20-%20Barber%20Empire/" target="_blank" rel="noopener">
+            <img src="thumbs/mr16-barber-empire.webp" alt="Barber Empire" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR16</span>
+            <h3>Barber Empire</h3>
+            <p>موقع حلاقة رجالية بثلاث فروع، بأسعار واضحة وحجز أونلاين.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="beauty" data-code="MR29" data-name="El Osta Barbershop App" data-desc="تطبيق حجز حلاق: ميعادك محجوز، وطابور الفرع لايف، ونقاط ولاء.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR29%20-%20El%20Osta%20Barbershop%20App/" target="_blank" rel="noopener">
+            <img src="thumbs/mr29-el-osta-barbershop-app.webp" alt="El Osta Barbershop App" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR29</span>
+            <h3>El Osta Barbershop App</h3>
+            <p>تطبيق حجز حلاق: ميعادك محجوز، وطابور الفرع لايف، ونقاط ولاء.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="beauty" data-code="MR47" data-name="Lamsa Salon Dashboard" data-desc="لوحة إدارة صالون: مواعيد اليوم وإيراد الأسبوع وأداء الفريق.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR47%20-%20Lamsa%20Salon%20Dashboard/" target="_blank" rel="noopener">
+            <img src="thumbs/mr47-lamsa-salon-dashboard.webp" alt="Lamsa Salon Dashboard" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR47</span>
+            <h3>Lamsa Salon Dashboard</h3>
+            <p>لوحة إدارة صالون: مواعيد اليوم وإيراد الأسبوع وأداء الفريق.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="beauty" data-code="MR89" data-name="Saloni Salon Manager" data-desc="نظام صالون كامل: مواعيد وإيراد وعمولات ومتابعة العميلات.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR89%20-%20Saloni%20Salon%20Manager/" target="_blank" rel="noopener">
+            <img src="thumbs/mr89-saloni-salon-manager.webp" alt="Saloni Salon Manager" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR89</span>
+            <h3>Saloni Salon Manager</h3>
+            <p>نظام صالون كامل: مواعيد وإيراد وعمولات ومتابعة العميلات.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-education" data-cat="education">
+        <header class="group-head">
+          <h2>تعليم وتدريب</h2>
+          <span class="badge"><b data-count>٤</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="education" data-code="MR27" data-name="Dorosi Tutor Manager" data-desc="إدارة مجموعات الدروس والحضور والأقساط للمدرّس الخاص.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR27%20-%20Dorosi%20Tutor%20Manager/" target="_blank" rel="noopener">
+            <img src="thumbs/mr27-dorosi-tutor-manager.webp" alt="Dorosi Tutor Manager" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR27</span>
+            <h3>Dorosi Tutor Manager</h3>
+            <p>إدارة مجموعات الدروس والحضور والأقساط للمدرّس الخاص.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="education" data-code="MR28" data-name="Dros" data-desc="نظام سنتر: حضور ومدفوعات وامتحانات وتقرير أسبوعي لولي الأمر.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR28%20-%20Dros/" target="_blank" rel="noopener">
+            <img src="thumbs/mr28-dros.webp" alt="Dros" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR28</span>
+            <h3>Dros</h3>
+            <p>نظام سنتر: حضور ومدفوعات وامتحانات وتقرير أسبوعي لولي الأمر.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="education" data-code="MR50" data-name="Loghaty Language Institute" data-desc="موقع معهد لغات بمستويات CEFR واختبار تحديد مستوى مجاني.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR50%20-%20Loghaty%20Language%20Institute/" target="_blank" rel="noopener">
+            <img src="thumbs/mr50-loghaty-language-institute.webp" alt="Loghaty Language Institute" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR50</span>
+            <h3>Loghaty Language Institute</h3>
+            <p>موقع معهد لغات بمستويات CEFR واختبار تحديد مستوى مجاني.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="education" data-code="MR52" data-name="Manhaj Elearning Platform" data-desc="منصة كورسات أونلاين بمسارات مرتبة واختبارات وشهادة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR52%20-%20Manhaj%20Elearning%20Platform/" target="_blank" rel="noopener">
+            <img src="thumbs/mr52-manhaj-elearning-platform.webp" alt="Manhaj Elearning Platform" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR52</span>
+            <h3>Manhaj Elearning Platform</h3>
+            <p>منصة كورسات أونلاين بمسارات مرتبة واختبارات وشهادة.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-fitness" data-cat="fitness">
+        <header class="group-head">
+          <h2>رياضة ولياقة</h2>
+          <span class="badge"><b data-count>١</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="fitness" data-code="MR43" data-name="Iron Coach Gym Manager" data-desc="إدارة اشتراكات الجيم والتجديدات والحضور بالباركود.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR43%20-%20Iron%20Coach%20Gym%20Manager/" target="_blank" rel="noopener">
+            <img src="thumbs/mr43-iron-coach-gym-manager.webp" alt="Iron Coach Gym Manager" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR43</span>
+            <h3>Iron Coach Gym Manager</h3>
+            <p>إدارة اشتراكات الجيم والتجديدات والحضور بالباركود.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-retail" data-cat="retail">
+        <header class="group-head">
+          <h2>تجارة ومتاجر</h2>
+          <span class="badge"><b data-count>٦</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="retail" data-code="MR30" data-name="Elegance Boutique" data-desc="بوتيك عبايات وسواريه بأسعار معلنة ومقاسات واستبدال ١٤ يوم.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR30%20-%20Elegance%20Boutique/" target="_blank" rel="noopener">
+            <img src="thumbs/mr30-elegance-boutique.webp" alt="Elegance Boutique" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR30</span>
+            <h3>Elegance Boutique</h3>
+            <p>بوتيك عبايات وسواريه بأسعار معلنة ومقاسات واستبدال ١٤ يوم.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="retail" data-code="MR83" data-name="Qumasha Boutique App" data-desc="تطبيق بوتيك يعرض المقاسات المتاحة لكل قطعة ويطلب من الموبايل.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR83%20-%20Qumasha%20Boutique%20App/" target="_blank" rel="noopener">
+            <img src="thumbs/mr83-qumasha-boutique-app.webp" alt="Qumasha Boutique App" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR83</span>
+            <h3>Qumasha Boutique App</h3>
+            <p>تطبيق بوتيك يعرض المقاسات المتاحة لكل قطعة ويطلب من الموبايل.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="retail" data-code="MR12" data-name="Attar Al Sharq" data-desc="متجر عطور شرقية بأسعار معلنة وتوصيل لكل المحافظات.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR12%20-%20Attar%20Al%20Sharq/" target="_blank" rel="noopener">
+            <img src="thumbs/mr12-attar-al-sharq.webp" alt="Attar Al Sharq" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR12</span>
+            <h3>Attar Al Sharq</h3>
+            <p>متجر عطور شرقية بأسعار معلنة وتوصيل لكل المحافظات.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="retail" data-code="MR13" data-name="AURA" data-desc="متجر إضاءة ذكية تتوصل بالواي فاي وتتحكم فيها من الموبايل.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR13%20-%20AURA/" target="_blank" rel="noopener">
+            <img src="thumbs/mr13-aura.webp" alt="AURA" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR13</span>
+            <h3>AURA</h3>
+            <p>متجر إضاءة ذكية تتوصل بالواي فاي وتتحكم فيها من الموبايل.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="retail" data-code="MR100" data-name="Tijara Global" data-desc="موقع استيراد وتصدير: توريد من الصين وتركيا وتخليص جمركي.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR100%20-%20Tijara%20Global/" target="_blank" rel="noopener">
+            <img src="thumbs/mr100-tijara-global.webp" alt="Tijara Global" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR100</span>
+            <h3>Tijara Global</h3>
+            <p>موقع استيراد وتصدير: توريد من الصين وتركيا وتخليص جمركي.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="retail" data-code="MR106" data-name="Warsha" data-desc="ورشة تصنيع معادن: قص ليزر وثني ولحام وتشطيب.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR106%20-%20Warsha/" target="_blank" rel="noopener">
+            <img src="thumbs/mr106-warsha.webp" alt="Warsha" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR106</span>
+            <h3>Warsha</h3>
+            <p>ورشة تصنيع معادن: قص ليزر وثني ولحام وتشطيب.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-travel" data-cat="travel">
+        <header class="group-head">
+          <h2>سفر وفنادق</h2>
+          <span class="badge"><b data-count>٣</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="travel" data-code="MR77" data-name="Nuzul Hotel" data-desc="بيت ضيافة بوتيك في أسوان على كورنيش النيل.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR77%20-%20Nuzul%20Hotel/" target="_blank" rel="noopener">
+            <img src="thumbs/mr77-nuzul-hotel.webp" alt="Nuzul Hotel" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR77</span>
+            <h3>Nuzul Hotel</h3>
+            <p>بيت ضيافة بوتيك في أسوان على كورنيش النيل.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="travel" data-code="MR86" data-name="Rehlaty Travel Agency" data-desc="وكالة سفر برحلات مصر وإسطنبول وجورجيا بأسعار بالجنيه.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR86%20-%20Rehlaty%20Travel%20Agency/" target="_blank" rel="noopener">
+            <img src="thumbs/mr86-rehlaty-travel-agency.webp" alt="Rehlaty Travel Agency" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR86</span>
+            <h3>Rehlaty Travel Agency</h3>
+            <p>وكالة سفر برحلات مصر وإسطنبول وجورجيا بأسعار بالجنيه.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="travel" data-code="MR102" data-name="Travel Agency Os" data-desc="نظام إدارة وكالات السفر: حجوزات وتأشيرات وتقارير أرباح.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR102%20-%20Travel%20Agency%20Os/" target="_blank" rel="noopener">
+            <img src="thumbs/mr102-travel-agency-os.webp" alt="Travel Agency Os" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR102</span>
+            <h3>Travel Agency Os</h3>
+            <p>نظام إدارة وكالات السفر: حجوزات وتأشيرات وتقارير أرباح.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-realestate" data-cat="realestate">
+        <header class="group-head">
+          <h2>عقارات وديكور</h2>
+          <span class="badge"><b data-count>١</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="realestate" data-code="MR46" data-name="Lamsa Interior Design" data-desc="موقع تصميم داخلي وتنفيذ بأسعار بالمتر ومخططات 3D.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR46%20-%20Lamsa%20Interior%20Design/" target="_blank" rel="noopener">
+            <img src="thumbs/mr46-lamsa-interior-design.webp" alt="Lamsa Interior Design" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR46</span>
+            <h3>Lamsa Interior Design</h3>
+            <p>موقع تصميم داخلي وتنفيذ بأسعار بالمتر ومخططات 3D.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-saas" data-cat="saas">
+        <header class="group-head">
+          <h2>أنظمة ومنصات</h2>
+          <span class="badge"><b data-count>٨</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="saas" data-code="MR101" data-name="Tijarti" data-desc="منصة تجارة اجتماعية: متجر وكتالوج وأوردرات على واتساب.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR101%20-%20Tijarti/" target="_blank" rel="noopener">
+            <img src="thumbs/mr101-tijarti.webp" alt="Tijarti" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR101</span>
+            <h3>Tijarti</h3>
+            <p>منصة تجارة اجتماعية: متجر وكتالوج وأوردرات على واتساب.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="saas" data-code="MR103" data-name="Vexoria" data-desc="منصة تشغيل نماذج الذكاء الاصطناعي على الحافة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR103%20-%20Vexoria/" target="_blank" rel="noopener">
+            <img src="thumbs/mr103-vexoria.webp" alt="Vexoria" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR103</span>
+            <h3>Vexoria</h3>
+            <p>منصة تشغيل نماذج الذكاء الاصطناعي على الحافة.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="saas" data-code="MR105" data-name="Vortix Landing" data-desc="لوحة متابعة ليدز الإعلانات وتوزيعها على فريق المبيعات.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR105%20-%20Vortix%20Landing/" target="_blank" rel="noopener">
+            <img src="thumbs/mr105-vortix-landing.webp" alt="Vortix Landing" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR105</span>
+            <h3>Vortix Landing</h3>
+            <p>لوحة متابعة ليدز الإعلانات وتوزيعها على فريق المبيعات.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="saas" data-code="MR20" data-name="Content Machine" data-desc="خطة محتوى شهرية كاملة لعلامتك: أفكار وهوكس وكابشن.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR20%20-%20Content%20Machine/" target="_blank" rel="noopener">
+            <img src="thumbs/mr20-content-machine.webp" alt="Content Machine" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR20</span>
+            <h3>Content Machine</h3>
+            <p>خطة محتوى شهرية كاملة لعلامتك: أفكار وهوكس وكابشن.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="saas" data-code="MR21" data-name="Craft Brand Os AR" data-desc="نظام إدارة أصول الهوية البصرية للفرق والوكالات.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR21%20-%20Craft%20Brand%20Os%20AR/" target="_blank" rel="noopener">
+            <img src="thumbs/mr21-craft-brand-os-ar.webp" alt="Craft Brand Os AR" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR21</span>
+            <h3>Craft Brand Os AR</h3>
+            <p>نظام إدارة أصول الهوية البصرية للفرق والوكالات.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="saas" data-code="MR3" data-name="Ai Automation Space Presentation" data-desc="عرض تقديمي تفاعلي عن أتمتة العمليات بالذكاء الاصطناعي.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR3%20-%20Ai%20Automation%20Space%20Presentation/" target="_blank" rel="noopener">
+            <img src="thumbs/mr3-ai-automation-space-presentation.webp" alt="Ai Automation Space Presentation" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR3</span>
+            <h3>Ai Automation Space Presentation</h3>
+            <p>عرض تقديمي تفاعلي عن أتمتة العمليات بالذكاء الاصطناعي.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="saas" data-code="MR34" data-name="Fatoora Pro Demo" data-desc="فواتير إلكترونية متوافقة مع مصلحة الضرائب وتقارير تحصيل.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR34%20-%20Fatoora%20Pro%20Demo/" target="_blank" rel="noopener">
+            <img src="thumbs/mr34-fatoora-pro-demo.webp" alt="Fatoora Pro Demo" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR34</span>
+            <h3>Fatoora Pro Demo</h3>
+            <p>فواتير إلكترونية متوافقة مع مصلحة الضرائب وتقارير تحصيل.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="saas" data-code="MR35" data-name="Fatoorati Invoice Tool" data-desc="أداة فاتورة إلكترونية بضريبة القيمة المضافة في دقيقة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR35%20-%20Fatoorati%20Invoice%20Tool/" target="_blank" rel="noopener">
+            <img src="thumbs/mr35-fatoorati-invoice-tool.webp" alt="Fatoorati Invoice Tool" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR35</span>
+            <h3>Fatoorati Invoice Tool</h3>
+            <p>أداة فاتورة إلكترونية بضريبة القيمة المضافة في دقيقة.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-services" data-cat="services">
+        <header class="group-head">
+          <h2>خدمات وأعمال</h2>
+          <span class="badge"><b data-count>٤</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="services" data-code="MR107" data-name="Warsha App" data-desc="تطبيق حجز صيانة السيارة واستلامها من باب البيت.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR107%20-%20Warsha%20App/" target="_blank" rel="noopener">
+            <img src="thumbs/mr107-warsha-app.webp" alt="Warsha App" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR107</span>
+            <h3>Warsha App</h3>
+            <p>تطبيق حجز صيانة السيارة واستلامها من باب البيت.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="services" data-code="MR48" data-name="Lava Station" data-desc="محطة وقود وخدمات سيارات مع غسيل ونقاط ولاء.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR48%20-%20Lava%20Station/" target="_blank" rel="noopener">
+            <img src="thumbs/mr48-lava-station.webp" alt="Lava Station" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR48</span>
+            <h3>Lava Station</h3>
+            <p>محطة وقود وخدمات سيارات مع غسيل ونقاط ولاء.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="services" data-code="MR41" data-name="Hubspace" data-desc="مساحة عمل مشتركة في المعادي: مكاتب وقاعات اجتماعات بالساعة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR41%20-%20Hubspace/" target="_blank" rel="noopener">
+            <img src="thumbs/mr41-hubspace.webp" alt="Hubspace" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR41</span>
+            <h3>Hubspace</h3>
+            <p>مساحة عمل مشتركة في المعادي: مكاتب وقاعات اجتماعات بالساعة.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="services" data-code="MR37" data-name="Freim Photography Studio" data-desc="استوديو تصوير أفراح وبورتريه ومنتجات بباقات واضحة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR37%20-%20Freim%20Photography%20Studio/" target="_blank" rel="noopener">
+            <img src="thumbs/mr37-freim-photography-studio.webp" alt="Freim Photography Studio" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR37</span>
+            <h3>Freim Photography Studio</h3>
+            <p>استوديو تصوير أفراح وبورتريه ومنتجات بباقات واضحة.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="group" id="g-apps" data-cat="apps">
+        <header class="group-head">
+          <h2>تطبيقات وأدوات</h2>
+          <span class="badge"><b data-count>٥</b> ديمو</span>
+        </header>
+        <div class="grid">
+        <article class="card" data-cat="apps" data-code="MR51" data-name="Luxe Todo Interactive Demo" data-desc="تطبيق مهام تفاعلي يركّز على ثلاث مهام في اليوم.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR51%20-%20Luxe%20Todo%20Interactive%20Demo/" target="_blank" rel="noopener">
+            <img src="thumbs/mr51-luxe-todo-interactive-demo.webp" alt="Luxe Todo Interactive Demo" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR51</span>
+            <h3>Luxe Todo Interactive Demo</h3>
+            <p>تطبيق مهام تفاعلي يركّز على ثلاث مهام في اليوم.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="apps" data-code="MR78" data-name="Premium Todo App Ui" data-desc="لوحة مهام بثلاث حالات واختصارات كيبورد كاملة.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR78%20-%20Premium%20Todo%20App%20Ui/" target="_blank" rel="noopener">
+            <img src="thumbs/mr78-premium-todo-app-ui.webp" alt="Premium Todo App Ui" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR78</span>
+            <h3>Premium Todo App Ui</h3>
+            <p>لوحة مهام بثلاث حالات واختصارات كيبورد كاملة.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="apps" data-code="MR110" data-name="Wird Islamic Companion App" data-desc="مواقيت الصلاة والأذكار وختمة القرآن في تطبيق واحد.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR110%20-%20Wird%20Islamic%20Companion%20App/" target="_blank" rel="noopener">
+            <img src="thumbs/mr110-wird-islamic-companion-app.webp" alt="Wird Islamic Companion App" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR110</span>
+            <h3>Wird Islamic Companion App</h3>
+            <p>مواقيت الصلاة والأذكار وختمة القرآن في تطبيق واحد.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="apps" data-code="MR2" data-name="Ahmed Sadek CV" data-desc="سيرة ذاتية تفاعلية لمصمم جرافيك وموشن جرافيك.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR2%20-%20Ahmed%20Sadek%20CV/" target="_blank" rel="noopener">
+            <img src="thumbs/mr2-ahmed-sadek-cv.webp" alt="Ahmed Sadek CV" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR2</span>
+            <h3>Ahmed Sadek CV</h3>
+            <p>سيرة ذاتية تفاعلية لمصمم جرافيك وموشن جرافيك.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="apps" data-code="MR23" data-name="Dawa Wedding Invitation" data-desc="دعوة زفاف إلكترونية بالبرنامج والموقع وتأكيد الحضور.">
+          <a class="shot" href="https://nexora-01-eg.github.io/mr-demos-misc/MR23%20-%20Dawa%20Wedding%20Invitation/" target="_blank" rel="noopener">
+            <img src="thumbs/mr23-dawa-wedding-invitation.webp" alt="Dawa Wedding Invitation" loading="lazy" width="720" height="450">
+            <span class="go">افتح الديمو <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <div class="body">
+            <span class="code">MR23</span>
+            <h3>Dawa Wedding Invitation</h3>
+            <p>دعوة زفاف إلكترونية بالبرنامج والموقع وتأكيد الحضور.</p>
+          </div>
+        </article>
+        </div>
+      </section>
+    </div>
+
+    <p class="empty" id="empty" hidden>مفيش ديمو بالاسم ده. جرّب كلمة تانية، أو <b>ارجع لكل المجالات</b>.</p>
+  </div>
+</main>
+
+<button id="totop" class="totop" aria-label="ارجع لفوق">↑</button>
+
+<footer>
+  <div class="wrap">
+    <span>معرض الديمو — محمد صادق · <b id="shown">٦٣</b> من ٦٣ ديمو · آخر تحديث 20 / 12 / 2026</span>
+    <span><a href="https://nexora-01-eg.github.io/work/" target="_blank" rel="noopener">البورتفوليو</a> · <a href="https://github.com/nexora-01-eg" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q'), chips=[].slice.call(document.querySelectorAll('.chip'));
+  var groups=[].slice.call(document.querySelectorAll('.group')), cards=[].slice.call(document.querySelectorAll('.card'));
+  var empty=document.getElementById('empty'), shown=document.getElementById('shown');
+  var cat='all';
+  function norm(s){return (s||'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\u064B-\u0652]/g,'');}
+  cards.forEach(function(c){c._s=norm(c.dataset.name+' '+c.dataset.desc+' '+c.dataset.code);});
+  function apply(){
+    var term=norm(q.value.trim()), n=0;
+    cards.forEach(function(c){
+      var ok=(cat==='all'||c.dataset.cat===cat)&&(!term||c._s.indexOf(term)>-1);
+      c.hidden=!ok; if(ok)n++;
+    });
+    groups.forEach(function(g){
+      var vis=[].slice.call(g.querySelectorAll('.card')).filter(function(c){return !c.hidden;}).length;
+      g.hidden=vis===0;
+      var b=g.querySelector('[data-count]'); if(b)b.textContent=vis.toLocaleString('ar-EG');
+    });
+    empty.hidden=n>0; shown.textContent=n.toLocaleString('ar-EG');
+  }
+  q.addEventListener('input',apply);
+  q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';apply();}});
+  chips.forEach(function(ch){ch.addEventListener('click',function(){
+    chips.forEach(function(x){x.classList.remove('is-active');}); ch.classList.add('is-active');
+    cat=ch.dataset.cat; apply();
+    var g=cat!=='all'?document.getElementById('g-'+cat):null;
+    if(g){window.scrollTo({top:g.getBoundingClientRect().top+window.scrollY-150,behavior:'smooth'});}
+    else if(cat==='all'){window.scrollTo({top:0,behavior:'smooth'});}
+  });});
+  apply();
+  var tt=document.getElementById('totop');
+  window.addEventListener('scroll',function(){tt.classList.toggle('is-on',window.scrollY>700);},{passive:true});
+  tt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
