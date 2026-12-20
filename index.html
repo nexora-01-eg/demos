@@ -63,7 +63,23 @@ a{color:inherit;text-decoration:none}
 .top-link:hover{border-color:rgba(216,180,107,.5); background:rgba(216,180,107,.09); color:var(--gold2)}
 
 /* hero */
-.hero{padding:clamp(44px,7vw,84px) 0 26px}
+.hero{padding:clamp(40px,6vw,76px) 0 24px}
+.hero-grid{display:grid; grid-template-columns:1fr; gap:0}
+@media (min-width:1000px){.hero-grid{grid-template-columns:1.06fr .94fr; align-items:center; gap:24px}}
+.hero-visual{display:none; position:relative; height:360px; margin-top:10px}
+@media (min-width:1000px){.hero-visual{display:block}}
+.stack{position:absolute; inset:0; perspective:1200px}
+.stack img{
+  position:absolute; width:60%; border-radius:14px; border:1px solid rgba(216,180,107,.3);
+  box-shadow:0 26px 60px rgba(0,0,0,.62), 0 0 0 1px rgba(0,0,0,.4); background:#0e0e12;
+}
+.stack .s1{top:3%; inset-inline-start:5%; transform:rotate(-7deg); opacity:.86}
+.stack .s2{top:15%; inset-inline-start:26%; transform:rotate(1.5deg); z-index:2}
+.stack .s3{top:38%; inset-inline-start:47%; transform:rotate(7deg); opacity:.94; z-index:3}
+.hero-visual::before{
+  content:""; position:absolute; inset:6% 4% 4% 10%; border-radius:50%;
+  background:radial-gradient(circle at 50% 50%, rgba(216,180,107,.16), transparent 68%); filter:blur(14px);
+}
 .eyebrow{
   display:inline-flex; align-items:center; gap:9px; font-size:12.5px; color:var(--gold);
   border:1px solid rgba(216,180,107,.28); border-radius:999px; padding:7px 15px;
@@ -184,10 +200,19 @@ footer a:hover{opacity:1; text-decoration:underline}
 
 <main id="top">
   <div class="wrap">
-    <section class="hero">
+    <section class="hero hero-grid">
+      <div>
       <span class="eyebrow"><i></i> ٦٣ ديمو حقيقي · ١١ مجال</span>
       <h1>كل الديموهات <em>قدامك</em><br>في مكان واحد</h1>
       <p>كل موقع وتطبيق ونظام بنيته، بصورة من أول شاشة ولينك يفتحه على طول. مقسّمين بالمجال، ولو عايز حاجة معيّنة اكتب اسمها في البحث.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="stack">
+          <img class="s1" src="thumbs/mr1-adl-law-firm.webp" alt="" loading="lazy">
+          <img class="s2" src="thumbs/mr55-medcore-hospital-dashboard.webp" alt="" loading="lazy">
+          <img class="s3" src="thumbs/mr16-barber-empire.webp" alt="" loading="lazy">
+        </div>
+      </div>
     </section>
 
     <section class="controls">
