@@ -1006,5 +1006,14 @@
   "url": "https://nexora-01-eg.github.io/mr-demos-food/MR97%20-%20Tabaq%20Restaurant%20App/",
   "slug": "mr97-tabaq-restaurant-app",
   "repo": "food"
+ },
+ {
+  "code": "MR112",
+  "name": "Shamsa Solar Solutions",
+  "desc": "شمسة: صفحة تعريفية تجريبية لحلول الطاقة الشمسية للمنازل والأعمال والمزارع.",
+  "cat": "services",
+  "url": "https://nexora-01-eg.github.io/demos/MR112%20-%20Shamsa%20Solar%20Solutions/",
+  "slug": "mr112-shamsa-solar-solutions",
+  "repo": "demos"
  }
 ]
